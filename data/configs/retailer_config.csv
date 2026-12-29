@@ -1,0 +1,6 @@
+database,datasource,tablename,loadtype,watermark,is_active,targetpath
+retailerDB,retailer-mysql-db,bproducts,Full Load,,1,landing/retailer-db/products
+retailerDB,retailer-mysql-db,categories,Full Load,,1,landing/retailer-db/categories
+retailerDB,retailer-mysql-db,customers,Incremental,updated_at,1,landing/retailer-db/customers
+retailerDB,retailer-mysql-db,orders,Incremental,updated_at,1,landing/retailer-db/orders
+retailerDB,retailer-mysql-db,order_items,Incremental,updated_at,1,landing/retailer-db/order_items
